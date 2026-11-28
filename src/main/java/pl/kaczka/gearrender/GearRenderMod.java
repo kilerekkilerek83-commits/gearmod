@@ -36,7 +36,7 @@ public class GearRenderMod {
     public void init(FMLInitializationEvent e) {
         openKey = new KeyBinding("Otworz Gear Render", Keyboard.KEY_P, "Gear Render Kaczka");
         ClientRegistry.registerKeyBinding(openKey);
-        cfgFile = new File(Minecraft.getMinecraft().mcDataDir, "config/gearrender.properties");
+       cfgFile = new File("config/gearrender.properties");
         load();
         MinecraftForge.EVENT_BUS.register(this);
     }
